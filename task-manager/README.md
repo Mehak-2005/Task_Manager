@@ -180,20 +180,7 @@ npm run dev
 
 ---
 
-## 🧭 Admin Access
 
-To manage database, authentication, and rules:
-
-👉 Visit the **Firebase Console**
-https://console.firebase.google.com/
-
----
-
-## 📸 Screenshots
-
-*Add UI screenshots here (Kanban board, login screen, etc.)*
-
----
 
 ## 🤝 Contributing
 
@@ -213,8 +200,8 @@ This project is licensed under the MIT License.
 
 ## 📬 Contact
 
-* GitHub: https://github.com/your-username
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* GitHub: https://github.com/Mehak-2005
+* Email: mehakm9620@gmail.com
 
 ---
 
