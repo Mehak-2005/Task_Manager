@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  
+  --color-bg: #0F1115;
+  --color-card: #1C1E24;
+  --color-border: #2D3039;
+  --color-accent-purple: #9D7BFF;
+  --color-accent-blue: #3E9DFF;
+  --color-accent-green: #4ADE80;
+  --color-text-main: #FFFFFF;
+  --color-text-dim: #8E9299;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-main font-sans;
+  }
+}
+
+.bento-card {
+  @apply bg-card border border-border rounded-[24px] p-6 transition-all duration-300;
+}
+
+.bento-grid-item {
+  @apply transition-all duration-300 hover:border-text-dim/30;
+}
